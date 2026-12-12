@@ -84,3 +84,4 @@ nav a.on{color:var(--ink)}
 .jsec{background:#fff;border-top:1px solid var(--line);padding:80px 0 100px}.jsec .two{padding:0}
 .eh{font:600 1.15rem SS,serif;margin:0 0 6px}.er .en{display:flex;flex-direction:column}.er i{font-style:italic;font-family:SS,serif;font-size:1.05rem}.er em{font-style:normal;color:var(--acc);font-size:.85rem;font-weight:500}
 @media screen and (max-width:680px){.tsec .tc{columns:1}}
+.jl{display:flex;gap:22px;margin:14px 0 0;font-size:.88rem;font-weight:500}.jl a{color:var(--acc)}
