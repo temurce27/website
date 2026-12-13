@@ -90,3 +90,5 @@ nav a.on{color:var(--ink)}
 .prj li{display:grid;grid-template-columns:110px 1fr;gap:20px;padding:18px 0;border-bottom:1px solid var(--line)}.prj li:first-child{padding-top:0}
 .py{font:400 1rem SS,serif;color:var(--acc)}.pn{margin:0 0 4px;font:400 1.12rem/1.42 SS,serif}.pr{margin:0;font-size:.86rem;color:var(--mute)}
 @media screen and (max-width:680px){.prj li{grid-template-columns:1fr;gap:4px}.psec{padding-top:64px}}
+
+.pl li{position:relative;padding-left:3.1em}.pl .no{position:absolute;left:0;top:.28em;width:2.4em;text-align:right;font:400 .82rem/1.4 Inter,system-ui,sans-serif;color:var(--mute);font-variant-numeric:tabular-nums}
