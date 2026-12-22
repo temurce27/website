@@ -92,3 +92,7 @@ nav a.on{color:var(--ink)}
 @media screen and (max-width:680px){.prj li{grid-template-columns:1fr;gap:4px}.psec{padding-top:64px}}
 
 .pl li{position:relative;padding-left:3.1em}.pl .no{position:absolute;left:0;top:.28em;width:2.4em;text-align:right;font:400 .82rem/1.4 Inter,system-ui,sans-serif;color:var(--mute);font-variant-numeric:tabular-nums}
+
+.sc-lead{max-width:680px;color:var(--mute);margin:-14px 0 30px;font-size:.95rem;line-height:1.6}.yg>h3.sc-h{font-size:1.05rem;line-height:1.35}
+.sc-lead a{color:var(--acc)}
+#scales .pl li{padding-left:0}
